@@ -20,10 +20,8 @@ import com.neemre.btcdcli4j.domain.enums.ScriptTypes;
 @EqualsAndHashCode(callSuper = false)
 @JsonInclude(Include.NON_NULL)
 @JsonIgnoreProperties(ignoreUnknown = true)
-public class PubKeyScript extends Entity {
+public class PubKeyScript extends SignatureScript {
 	
-	private String asm;
-	private String hex;
 	private Integer reqSigs;
 	private ScriptTypes type;
 	private List<String> addresses;
