@@ -33,9 +33,9 @@ public enum PaymentCategories {
 
 	@JsonCreator
 	public static PaymentCategories forName(String name) {
-		if(name != null) {
-			for(PaymentCategories paymentCategory : PaymentCategories.values()) {
-				if(name.equals(paymentCategory.getName())) {
+		if (name != null) {
+			for (PaymentCategories paymentCategory : PaymentCategories.values()) {
+				if (name.equals(paymentCategory.getName())) {
 					return paymentCategory;
 				}
 			}
