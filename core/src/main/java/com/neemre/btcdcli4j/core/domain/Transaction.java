@@ -25,7 +25,7 @@ import com.neemre.btcdcli4j.core.common.Defaults;
 @JsonInclude(Include.NON_NULL)
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class Transaction extends Entity {
-	
+
 	@Setter(AccessLevel.NONE)
 	private BigDecimal amount;
 	@Setter(AccessLevel.NONE)
@@ -49,8 +49,8 @@ public class Transaction extends Entity {
 	private String to;
 	private List<PaymentOverview> details;
 	private String hex;
-	
-	
+
+
 	public void setAmount(BigDecimal amount) {
 		this.amount = amount.setScale(Defaults.DECIMAL_SCALE, Defaults.ROUNDING_MODE);
 	}
